@@ -1,0 +1,3 @@
+Case,Claim_Ref,Patient_Name_ID,Insurer_Name,Hospital_Name,Claimed_INR,Expected_Outcome
+Case 1,CLM-2026-DEMO-104,Aarav Sharma (ID: PT-8821),CareShield Health Insurance Ltd.,"GreenValley Multispeciality Hospital, Bengaluru",128800,"Partially Rejected / Needs Attention (missing Claim Form, USG, Prescription; room rent cap exceeded; consumables excluded)"
+Case 2,CLM-2026-DEMO-209,Priya Nair (ID: PT-9042),ArogyaPlus General Insurance Co. Ltd.,"Lotus Care Hospital, Bengaluru",40000,Reviewed / Ready to Submit (all 6 standard docs present; room within limit; consumables rider active)
